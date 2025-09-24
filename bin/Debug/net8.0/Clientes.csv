@@ -1,0 +1,16 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApp2
+{
+    class Clientes
+    {
+    ClienteID,Nombre,Correo,Edad
+1,Ana Pérez,ana.perez@email.com,28
+2,Carlos Gómez,carlos.gomez@email.com,35
+3,Lucía Torres,lucia.torres@email.com,22
+    }
+}
